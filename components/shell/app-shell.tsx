@@ -2,6 +2,7 @@
 
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { usePathname } from "next/navigation";
+import { Toaster } from "sonner";
 import { Sidebar } from "./sidebar";
 import { Topbar } from "./topbar";
 import { cn } from "@/lib/utils";
@@ -30,7 +31,8 @@ function subscribe(listener: () => void) {
   return () => listeners.delete(listener);
 }
 
-export function AppShell({ children }: { children: React.ReactNode }) {
+/** `account` is the server-rendered clinic switcher and user menu, slotted into the topbar. */
+export function AppShell({ children, account }: { children: React.ReactNode; account: React.ReactNode }) {
   const collapsed = useSyncExternalStore(subscribe, readCollapsed, () => false);
   const pathname = usePathname();
 
@@ -89,9 +91,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </div>
 
       <div className="flex min-w-0 flex-1 flex-col">
-        <Topbar onOpenMenu={() => setOpenedOn(pathname)} menuOpen={mobileOpen} />
+        <Topbar onOpenMenu={() => setOpenedOn(pathname)} menuOpen={mobileOpen} account={account} />
         <main className="flex-1 px-4 py-6 sm:px-6 lg:px-8 lg:py-8">{children}</main>
       </div>
+      <Toaster theme="system" position="bottom-right" closeButton />
+
     </div>
   );
 }

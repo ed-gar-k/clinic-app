@@ -4,6 +4,7 @@ import {
   ClipboardList,
   FlaskConical,
   LayoutDashboard,
+  Package,
   Pill,
   Receipt,
   Settings,
@@ -24,6 +25,7 @@ export const primaryNav: NavItem[] = [
   { label: "EMR", href: "/emr", icon: ClipboardList },
   { label: "Billing", href: "/billing", icon: Receipt },
   { label: "Pharmacy", href: "/pharmacy", icon: Pill },
+  { label: "Procurement", href: "/procurement", icon: Package },
   { label: "Lab", href: "/lab", icon: FlaskConical },
   { label: "Reports", href: "/reports", icon: ChartColumn },
 ];
@@ -31,18 +33,3 @@ export const primaryNav: NavItem[] = [
 export const secondaryNav: NavItem[] = [
   { label: "Settings", href: "/settings", icon: Settings },
 ];
-
-export type Clinic = { id: string; name: string; location: string };
-
-export const clinics: Clinic[] = [
-  { id: "riverside", name: "Riverside Family Clinic", location: "Main campus" },
-  { id: "northgate", name: "Northgate Medical Centre", location: "Satellite" },
-  { id: "hillview", name: "Hillview Pediatrics", location: "Satellite" },
-];
-
-export const currentUser = {
-  name: "Dr. Amara Okafor",
-  role: "Family physician",
-  email: "a.okafor@riverside.example",
-  initials: "AO",
-};

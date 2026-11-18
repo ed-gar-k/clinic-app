@@ -11,7 +11,7 @@ export const metadata: Metadata = { title: "Dashboard" };
 export default function DashboardPage() {
   return (
     <div className="mx-auto flex max-w-7xl flex-col gap-6">
-      <PageHeader title="Good morning, Dr. Okafor" description={`${todayLabel} · Riverside Family Clinic`} />
+      <PageHeader title="Good morning, Dr. Kiprono" description={`${todayLabel} · Riverside Family Clinic`} />
 
       <section aria-label="Today at a glance" className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
         <KpiCard

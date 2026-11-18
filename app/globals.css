@@ -22,6 +22,12 @@
   --chart-current: #0e7f6e;
   --chart-previous: #a9bbb6;
   --chart-grid: #e3e9e7;
+
+  /* Doctor identity colors on the calendar (categorical, not semantic). */
+  --doc-1: #0e7f6e;
+  --doc-2: #3b5bc4;
+  --doc-3: #a13e7c;
+  --doc-4: #94660a;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -46,6 +52,11 @@
     --chart-current: #3cc2a7;
     --chart-previous: #4c625c;
     --chart-grid: #1d322c;
+
+    --doc-1: #3cc2a7;
+    --doc-2: #8ea6f5;
+    --doc-3: #e584c0;
+    --doc-4: #dcab4a;
     color-scheme: dark;
   }
 }
@@ -66,6 +77,10 @@
   --color-good: var(--good);
   --color-warn: var(--warn);
   --color-critical: var(--critical);
+  --color-doc-1: var(--doc-1);
+  --color-doc-2: var(--doc-2);
+  --color-doc-3: var(--doc-3);
+  --color-doc-4: var(--doc-4);
 
   --font-sans: var(--font-body), "Segoe UI", system-ui, sans-serif;
   --font-display: var(--font-display-face), "Segoe UI", system-ui, sans-serif;
